@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# 배포
+lambda-deployment.zip
+lambda-deploy/
+
+# 민감한 정보
+*_accessKeys.csv
+*.csv
+cielo_accessKeys.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
