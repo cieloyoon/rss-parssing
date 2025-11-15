@@ -1,13 +1,37 @@
 # RSS 피드 Teams 자동화
 
-6개의 RSS 피드에서 최신 뉴스를 가져와 Microsoft Teams 채널로 자동 전송하는 Lambda 함수입니다.
+6개의 RSS 피드에서 최신 뉴스를 가져와 Microsoft Teams 채널로 자동 전송하는 AWS Lambda 함수입니다.
 
 ## 기능
 
 - 6개의 RSS 피드 자동 파싱
 - 중복 체크 (DynamoDB 사용)
 - Teams 채널로 Adaptive Card 형식 메시지 전송
-- 한국시간 기준 오전 8시, 오후 8시 하루 2번 실행
+- 한국시간 기준 오전 8시, 오후 8시 하루 2번 실행 (EventBridge)
+
+## 🚀 빠른 시작
+
+### 1단계: 준비 상태 확인
+```bash
+./check-ready.sh
+```
+
+### 2단계: AWS CLI 설정
+```bash
+./configure-aws.sh
+# 또는
+aws configure
+```
+
+### 3단계: 배포
+```bash
+export TEAMS_WEBHOOK_URL="your_webhook_url"
+./setup-aws.sh
+```
+
+**끝!** 🎉
+
+자세한 가이드: [QUICKSTART.md](QUICKSTART.md) | [AWS_SETUP_GUIDE.md](AWS_SETUP_GUIDE.md)
 
 ## RSS 피드
 

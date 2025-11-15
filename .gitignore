@@ -16,6 +16,7 @@ lambda-deploy/
 *_accessKeys.csv
 *.csv
 cielo_accessKeys.csv
+.env
 
 # IDE
 .vscode/
@@ -27,3 +28,30 @@ cielo_accessKeys.csv
 .DS_Store
 Thumbs.db
 
+# Terraform 파일들
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# 변수 파일 (민감 정보 포함)
+terraform.tfvars
+*.auto.tfvars
+
+# Lambda 배포 패키지
+package/
+lambda-deployment.zip
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration files
+.terraformrc
+terraform.rc
