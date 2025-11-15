@@ -8,11 +8,9 @@ from src.channels.teams import TeamsChannel
 # 기본 RSS 피드 URL 리스트
 DEFAULT_RSS_FEEDS = [
     "https://neo4j.com/blog/feed/",
-    "https://neo4j.com/news/feed/",
-    "https://neo4j.com/press-releases/feed/",
-    "https://www.knowledgegraph.tech/feed/",
     "https://graphwise.ai/feed/",
-    "https://feed.infoq.com/GraphDatabase/news",
+    "https://feed.infoq.com/",
+    "https://cloudblog.withgoogle.com/rss/"
 ]
 
 
